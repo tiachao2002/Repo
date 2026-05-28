@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>背英文單字站</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">國中英文單字學習</p>
+      <h1>背英文單字站</h1>
+      <p class="subtitle">用翻面卡片快速複習國中常見單字，中文翻譯一目了然。</p>
+    </header>
+
+    <main class="content">
+      <section class="control-panel">
+        <div>
+          <p class="label">目前進度</p>
+          <p id="progressText" class="progress-text">1 / 8</p>
+        </div>
+        <div class="button-row">
+          <button id="prevBtn" class="secondary-btn">上一個</button>
+          <button id="flipBtn" class="primary-btn">翻面</button>
+          <button id="nextBtn" class="secondary-btn">下一個</button>
+        </div>
+      </section>
+
+      <section class="card-section">
+        <div id="flashcard" class="flashcard" tabindex="0" role="button" aria-label="單字卡片，點擊翻面">
+          <div class="card-inner">
+            <div class="card-face card-front">
+              <p class="tag">英文</p>
+              <h2 id="wordText">apple</h2>
+              <p id="hintText" class="hint">點擊或按翻面來看中文意思</p>
+            </div>
+            <div class="card-face card-back">
+              <p class="tag">中文翻譯</p>
+              <h2 id="meaningText">蘋果</h2>
+              <p class="hint">想要再看英文，按一次翻面</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="word-list">
+        <h2>單字列表</h2>
+        <div id="wordList" class="word-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
